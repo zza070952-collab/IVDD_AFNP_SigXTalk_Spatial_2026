@@ -1,0 +1,4 @@
+pa_cutoff	pre_fit_gate	model_class	error	pair_count	n_active_triplets	n_returned	n_unreturned
+0.5	ELIGIBLE	ranger	NONE_RECORDED	6913	41473	36007	5466
+0.75	ELIGIBLE	NOT_LOGGED_IN_FROZEN_RUN	NONE_RECORDED	6709	40214	34787	5427
+0.9	ELIGIBLE	ranger	NONE_RECORDED	5814	34578	30412	4166

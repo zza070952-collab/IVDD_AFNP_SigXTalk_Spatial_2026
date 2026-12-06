@@ -1,0 +1,3 @@
+cohort	n_donors	spearman_rho	kendall_tau_b	identical_rank_n	max_rank_shift	paired_evaluable_n	direction_agree_n	UCell_positive_n	AUCell_positive_n
+GSE165722	8	1.0	0.9999999999999998	8	0.0	7	7	7	7
+GSE230808	8	0.9761904761904763	0.9285714285714285	6	1.0	8	8	6	6

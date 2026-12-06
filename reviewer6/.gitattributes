@@ -1,0 +1,2 @@
+# Preserve the bytes checked by MANIFEST.tsv across operating systems.
+* -text

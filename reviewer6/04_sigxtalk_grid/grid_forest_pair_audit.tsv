@@ -1,0 +1,4 @@
+pa_cutoff	active_pairs	shared_pairs_vs_baseline	same_ordered_predictors	same_pair_seed	same_predictors_and_seed	matched_input_returned_paths	matched_input_path_key_differences	matched_input_max_abs_PRS_difference	n_ranger_models	n_task_errors	n_null_models
+0.5	6913	6709	6684	445	445	2384	0	0.0	6913.0	0.0	0.0
+0.75	6709	6709	6709	6709	6709	34787	0	0.0	NA	NA	NA
+0.9	5814	5814	5644	114	114	614	0	0.0	5814.0	0.0	0.0

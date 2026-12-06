@@ -1,0 +1,33 @@
+depth	capture	disc	local_pair	capture_pairs	main_evaluable	main_included	NP_all	NP_eligible	AF_all	AF_eligible	reason
+100	GSM8746576_CTR	CTR_BL	True	4	True	True	43	43	14	7	included
+100	GSM8746576_CTR	CTR_BR	True	4	True	True	32	32	16	15	included
+100	GSM8746576_CTR	CTR_TL	True	4	True	True	55	55	15	12	included
+100	GSM8746576_CTR	CTR_TR	True	4	True	True	44	43	12	8	included
+100	GSM8746577_cKO	cKO_BL	False	3	True	False	13	13	13	3	AF<5
+100	GSM8746577_cKO	cKO_BR	True	3	True	True	22	22	18	9	included
+100	GSM8746577_cKO	cKO_TL	True	3	True	True	13	13	23	6	included
+100	GSM8746577_cKO	cKO_TR	True	3	True	True	14	13	15	9	included
+50	GSM8746576_CTR	CTR_BL	True	4	True	True	43	43	14	14	included
+50	GSM8746576_CTR	CTR_BR	True	4	True	True	32	32	16	16	included
+50	GSM8746576_CTR	CTR_TL	True	4	True	True	55	55	15	14	included
+50	GSM8746576_CTR	CTR_TR	True	4	True	True	44	44	12	11	included
+50	GSM8746577_cKO	cKO_BL	True	4	True	True	13	13	13	10	included
+50	GSM8746577_cKO	cKO_BR	True	4	True	True	22	22	18	18	included
+50	GSM8746577_cKO	cKO_TL	True	4	True	True	13	13	23	22	included
+50	GSM8746577_cKO	cKO_TR	True	4	True	True	14	14	15	13	included
+200	GSM8746576_CTR	CTR_BL	False	1	False	False	43	43	14	1	AF<5, two-capture rule failed
+200	GSM8746576_CTR	CTR_BR	True	1	False	False	32	32	16	8	two-capture rule failed
+200	GSM8746576_CTR	CTR_TL	False	1	False	False	55	54	15	4	AF<5, two-capture rule failed
+200	GSM8746576_CTR	CTR_TR	False	1	False	False	44	33	12	3	AF<5, two-capture rule failed
+200	GSM8746577_cKO	cKO_BL	False	0	False	False	13	13	13	0	AF<5, two-capture rule failed
+200	GSM8746577_cKO	cKO_BR	False	0	False	False	22	21	18	0	AF<5, two-capture rule failed
+200	GSM8746577_cKO	cKO_TL	False	0	False	False	13	13	23	2	AF<5, two-capture rule failed
+200	GSM8746577_cKO	cKO_TR	False	0	False	False	14	5	15	0	AF<5, two-capture rule failed
+500	GSM8746576_CTR	CTR_BL	False	0	False	False	43	27	14	0	AF<5, two-capture rule failed
+500	GSM8746576_CTR	CTR_BR	False	0	False	False	32	25	16	0	AF<5, two-capture rule failed
+500	GSM8746576_CTR	CTR_TL	False	0	False	False	55	40	15	0	AF<5, two-capture rule failed
+500	GSM8746576_CTR	CTR_TR	False	0	False	False	44	13	12	1	AF<5, two-capture rule failed
+500	GSM8746577_cKO	cKO_BL	False	0	False	False	13	4	13	0	NP<5, AF<5, two-capture rule failed
+500	GSM8746577_cKO	cKO_BR	False	0	False	False	22	17	18	0	AF<5, two-capture rule failed
+500	GSM8746577_cKO	cKO_TL	False	0	False	False	13	6	23	0	AF<5, two-capture rule failed
+500	GSM8746577_cKO	cKO_TR	False	0	False	False	14	0	15	0	NP<5, AF<5, two-capture rule failed

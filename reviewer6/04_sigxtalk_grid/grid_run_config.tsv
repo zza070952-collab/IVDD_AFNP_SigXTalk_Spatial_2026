@@ -1,0 +1,10 @@
+pa_cutoff	relative_max_cutoff	fit	seed	seed_rule	workers	threads	trees	mtry	importance	expression_cutoff	coexpression_cutoff	collection_gt	remove_genes	pa_operator	prs_operator	active_ssc_target_pairs	metrics	status
+0.5	0.005	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6913	rerun official matrices	COMPLETED
+0.5	0.01	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6913	rerun official matrices	COMPLETED
+0.5	0.05	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6913	rerun official matrices	COMPLETED
+0.75	0.005	FROZEN_RAW_RDS	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6709	rerun official matrices	COMPLETED
+0.75	0.01	FROZEN_RAW_RDS	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6709	rerun official matrices	COMPLETED
+0.75	0.05	FROZEN_RAW_RDS	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	6709	rerun official matrices	COMPLETED
+0.9	0.005	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	5814	rerun official matrices	COMPLETED
+0.9	0.01	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	5814	rerun official matrices	COMPLETED
+0.9	0.05	NEW_OFFICIAL_FIT	20261017	20261017 + 1-based TFTG position	4	1	500	3	permutation	0.1	0.1	1e-05	True	>	>	5814	rerun official matrices	COMPLETED
